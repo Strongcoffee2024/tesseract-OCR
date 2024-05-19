@@ -20,8 +20,8 @@ In addition, we also provide [documentation](https://digi.bib.uni-mannheim.de/te
 
 ## Tesseract models for historic prints
 
-Historic books printed in Fraktur script are supported by the standard models _frk_ and _script/Fraktur_.
-In addition we [trained our own models](https://github.com/tesseract-ocr/tesstrain/wiki/GT4HistOCR) on a wide range of historic books. They are available [online](https://ub-backup.bib.uni-mannheim.de/~stweil/tesstrain/). In many cases the results from those models (_Fraktur_5000000_, _frak2021_) are better than those from the standard models.
+Historic books printed in Fraktur script are supported by the standard models _deu_latf_ (formerly _frk_) and _script/Fraktur_.
+In addition we [trained our own models](https://github.com/tesseract-ocr/tesstrain/wiki/GT4HistOCR) on a wide range of historic books. They are available [online](https://ub-backup.bib.uni-mannheim.de/~stweil/tesstrain/). In many cases the results from those models (_Fraktur_5000000_, _frak2021_, _german_print_) are better than those from the standard models.
 
 ## History
 * [2024-05-19](https://github.com/UB-Mannheim/tesseract/commits/v5.4.0.20240519) Update Tesseract 5.4.0-rc2.
